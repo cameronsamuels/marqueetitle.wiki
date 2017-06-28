@@ -1,4 +1,4 @@
-Marquee.slim.js is a slim version of MarqueeTitle meant for the simplest usage. Instead of `MarqueeTitle`, it is `mqt`. It only contains one function, `mqt.start()`.
+[marquee.slim.js](https://github.com/CameronSamuels/marqueetitle/blob/master/bin/marquee.slim.js) is a slim version of MarqueeTitle meant for the simplest usage. Instead of `MarqueeTitle`, it is `mqt`. It only contains one function, `mqt.start()`.
 
 # Contents
 The source is as followed:
