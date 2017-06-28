@@ -1,4 +1,4 @@
-`MarqueeTitle.pause()` method pauses the marquee animation and keeps it where it was when called.
+The `MarqueeTitle.pause()` method pauses the marquee animation and keeps it where it was when called.
 
 # Usage
 The method can be used in many ways. See the following for example usages:
