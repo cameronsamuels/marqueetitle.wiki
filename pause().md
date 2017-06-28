@@ -13,6 +13,13 @@ game.pause = function() {
 }
 ```
 
+# Declaration
+The method is the exact same in the code as the following:
+
+``` javascript
+MarqueeTitle.pause = function() { clearInterval(MarqueeTitle.interval) }
+```
+
 # Parameters
 There is no parameters for this method.
 
