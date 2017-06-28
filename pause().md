@@ -14,11 +14,13 @@ game.pause = function() {
 ```
 
 # Declaration
-The method is the exact same in the code as the following:
+The method is the exact same in [marquee.js](https://github.com/CameronSamuels/marqueetitle/blob/master/bin/marquee.js) as the following:
 
 ``` javascript
 MarqueeTitle.pause = function() { clearInterval(MarqueeTitle.interval) }
 ```
+
+It is not defined in [marquee.slim.js](https://github.com/CameronSamuels/marqueetitle/blob/master/bin/marquee.slim.js).
 
 # Parameters
 There is no parameters for this method.
