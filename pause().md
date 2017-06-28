@@ -12,3 +12,9 @@ game.pause = function() {
    MarqueeTitle.pause(); //pause the marquee animation
 }
 ```
+
+# Parameters
+There is no parameters for this method.
+
+# About
+This method was added in release 2.0. 
