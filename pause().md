@@ -1,7 +1,7 @@
 `MarqueeTitle.pause()` method pauses the marquee animation and keeps it where left off.
 
 # Usage
-The method can be used in many ways.
+The method can be used in many ways. See the following for usages.
 
 ## Pause when game is paused
 [This example app](http://cameronsamuels.com/marqueetitle/examples/click-counter) allows the marquee to stop animation when the game is paused. View the [source](https://github.com/CameronSamuels/marqueetitle/tree/master/examples/click-counter) containing the following code:
