@@ -11,3 +11,6 @@ var mqt = {
   }
 }
 ```
+
+# Usage
+For usage of `mqt.start()`, see [mqt.start()](mqt.start()).
