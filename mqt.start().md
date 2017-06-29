@@ -1,4 +1,4 @@
-The `mqt.start` method is the only method in [marquee.slim.js](). It starts the animation.
+The `mqt.start` method starts the marquee animation. It's the only method in [marquee.slim.js](), and only for it.
 # Usage
 Call `mqt.start()` to start the marquee animation with `document.title` as the title and `"  "` as the sperator.
 # Parameters
