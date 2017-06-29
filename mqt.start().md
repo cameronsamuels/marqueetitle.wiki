@@ -10,7 +10,7 @@ There are 2 parameters for this method.
 |seperator|A string to go in between the end and beginning. Default is `"  "`
 
 # Declaration
-In [marquee.slim.js](), it is declared as the following,
+The method is declared in marquee.slim.js as the following:
 ``` javascript
 start : function(a, b) {
   mqt.d = ((a || document.title) + (b||"  ")).split('');
