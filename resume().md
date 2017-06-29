@@ -13,6 +13,9 @@ game.resume = function() {
 }
 ```
 
+# Parameters
+There are no parameters for this method.
+
 # Declaration
 The method is declared in [marquee.js](https://github.com/CameronSamuels/marqueetitle/blob/master/bin/marquee.js) as the following:
 
@@ -21,9 +24,6 @@ MarqueeTitle.resume = function() { MarqueeTitle.interval = setInterval(MarqueeTi
 ```
 
 It is not defined in [marquee.slim.js](https://github.com/CameronSamuels/marqueetitle/blob/master/bin/marquee.slim.js).
-
-# Parameters
-There are no parameters for this method.
 
 # About
 This method was added in release 2.0.
