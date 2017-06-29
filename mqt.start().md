@@ -17,3 +17,5 @@ start : function(a, b) {
   setInterval(function(){mqt.d.push(mqt.d[0]),mqt.d.shift();document.title=mqt.d.join("")},250)
 }
 ```
+# About
+This method was added in release 2.0 along with marquee.slim.js.
