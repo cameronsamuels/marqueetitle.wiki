@@ -14,3 +14,6 @@ var mqt = {
 
 # Usage
 For usage of `mqt.start()`, see [mqt.start()](mqt.start()).
+
+# About
+This file was added in release 2.0.
