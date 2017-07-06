@@ -1,13 +1,13 @@
 The `mqt.start()` method starts the marquee animation. It's the only method in [marquee.slim.js](https://github.com/CameronSamuels/marqueetitle/blob/master/bin/marquee.slim.js), and only in it.
 # Usage
-Call `mqt.start()` to start the marquee animation with `document.title` as the title and `"  "` as the sperator.
+Call `mqt.start()` to start the marquee animation with `document.title` as the title and `"  "` as the separator.
 # Parameters
 There are 2 parameters for this method.
 
 |Name|Description
 |---|---
 |title (`a`)|A string for the title. Default is `document.title`
-|seperator (`b`)|A string to go in between the end and beginning. Default is `"  "`
+|separator (`b`)|A string to go in between the end and beginning. Default is `"  "`
 
 # Declaration
 The method is declared in [marquee.slim.js](https://github.com/CameronSamuels/marqueetitle/blob/master/bin/marquee.slim.js) as the following:
